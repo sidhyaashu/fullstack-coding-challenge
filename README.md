@@ -89,8 +89,8 @@ The core functionality allows authenticated users to generate a limited number o
 
 1.  **Clone the repository:**
     ```bash
-    git clone https://github.com/sidhyaashu/sidhyaashu-fullstack-coding-challenge.git
-    cd sidhyaashu-fullstack-coding-challenge/server
+    git clone https://github.com/sidhyaashu/fullstack-coding-challenge.git
+    cd fullstack-coding-challenge/server
     ```
 
 2.  **Create and activate a virtual environment:**
